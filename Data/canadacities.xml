@@ -1,0 +1,3003 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<canadian_cities>
+  <canada_city>
+    <id>1124001699</id>
+    <city>Maple Ridge</city>
+    <city_ascii>Maple Ridge</city_ascii>
+    <lat>49.2167</lat>
+    <lng>-122.6</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>90990</population>
+    <density>339.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124719084</id>
+    <city>Nain</city>
+    <city_ascii>Nain</city_ascii>
+    <lat>56.5422</lat>
+    <lng>-61.6928</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+    <capital />
+    <population>1125</population>
+    <density>11.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124856215</id>
+    <city>Red Lake</city>
+    <city_ascii>Red Lake</city_ascii>
+    <lat>51.0333</lat>
+    <lng>-93.8333</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>4107</population>
+    <density>6.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124080626</id>
+    <city>Kelowna</city>
+    <city_ascii>Kelowna</city_ascii>
+    <lat>49.8881</lat>
+    <lng>-119.4956</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>181380</population>
+    <density>682.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124559506</id>
+    <city>Sherbrooke</city>
+    <city_ascii>Sherbrooke</city_ascii>
+    <lat>45.4</lat>
+    <lng>-71.9</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>172950</population>
+    <density>489.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124376843</id>
+    <city>Hearst</city>
+    <city_ascii>Hearst</city_ascii>
+    <lat>49.6869</lat>
+    <lng>-83.6544</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>5070</population>
+    <density>51.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124057160</id>
+    <city>Rankin Inlet</city>
+    <city_ascii>Rankin Inlet</city_ascii>
+    <lat>62.83</lat>
+    <lng>-92.1321</lng>
+    <province_abbrev>NU</province_abbrev>
+    <province>Nunavut</province>
+    <capital />
+    <population>2842</population>
+    <density>140.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124093123</id>
+    <city>Brooks</city>
+    <city_ascii>Brooks</city_ascii>
+    <lat>50.5642</lat>
+    <lng>-111.8989</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>14924</population>
+    <density>819.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124512812</id>
+    <city>Burns Lake</city>
+    <city_ascii>Burns Lake</city_ascii>
+    <lat>54.2292</lat>
+    <lng>-125.7625</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>2117</population>
+    <density>269.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124158154</id>
+    <city>Prince Albert</city>
+    <city_ascii>Prince Albert</city_ascii>
+    <lat>53.2</lat>
+    <lng>-105.75</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>37756</population>
+    <density>562.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124339378</id>
+    <city>Port McNeill</city>
+    <city_ascii>Port McNeill</city_ascii>
+    <lat>50.5903</lat>
+    <lng>-127.0847</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>2234</population>
+    <density>149.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124741456</id>
+    <city>St. John's</city>
+    <city_ascii>St. John's</city_ascii>
+    <lat>47.4817</lat>
+    <lng>-52.7971</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+    <capital>provincial</capital>
+    <population>185565</population>
+    <density>247.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124182375</id>
+    <city>Mirabel</city>
+    <city_ascii>Mirabel</city_ascii>
+    <lat>45.65</lat>
+    <lng>-74.0833</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>61108</population>
+    <density>126.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124340223</id>
+    <city>Barrie</city>
+    <city_ascii>Barrie</city_ascii>
+    <lat>44.3711</lat>
+    <lng>-79.6769</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>154676</population>
+    <density>1493.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124937351</id>
+    <city>Port Hardy</city>
+    <city_ascii>Port Hardy</city_ascii>
+    <lat>50.7225</lat>
+    <lng>-127.4928</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>4132</population>
+    <density>106.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124613898</id>
+    <city>Penticton</city>
+    <city_ascii>Penticton</city_ascii>
+    <lat>49.4911</lat>
+    <lng>-119.5886</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>36893</population>
+    <density>857.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124381797</id>
+    <city>Wawa</city>
+    <city_ascii>Wawa</city_ascii>
+    <lat>47.9931</lat>
+    <lng>-84.7736</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>2905</population>
+    <density>7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124962070</id>
+    <city>Salluit</city>
+    <city_ascii>Salluit</city_ascii>
+    <lat>62.2013</lat>
+    <lng>-75.6337</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>1483</population>
+    <density>101.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124400266</id>
+    <city>Newmarket</city>
+    <city_ascii>Newmarket</city_ascii>
+    <lat>44.05</lat>
+    <lng>-79.4667</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>87942</population>
+    <density>2284.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124001426</id>
+    <city>Milton</city>
+    <city_ascii>Milton</city_ascii>
+    <lat>43.5083</lat>
+    <lng>-79.8833</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>132979</population>
+    <density>365.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124624283</id>
+    <city>Drummondville</city>
+    <city_ascii>Drummondville</city_ascii>
+    <lat>45.8833</lat>
+    <lng>-72.4833</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>79258</population>
+    <density>320.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124261024</id>
+    <city>Windsor</city>
+    <city_ascii>Windsor</city_ascii>
+    <lat>42.2833</lat>
+    <lng>-83</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>306519</population>
+    <density>1572.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124800737</id>
+    <city>Windsor</city>
+    <city_ascii>Windsor</city_ascii>
+    <lat>44.9803</lat>
+    <lng>-64.1292</lng>
+    <province_abbrev>NS</province_abbrev>
+    <province>Nova Scotia</province>
+    <capital />
+    <population>5514</population>
+    <density>400.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124393373</id>
+    <city>Chatham</city>
+    <city_ascii>Chatham</city_ascii>
+    <lat>42.4229</lat>
+    <lng>-82.1324</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>103988</population>
+    <density>42.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124080468</id>
+    <city>Oakville</city>
+    <city_ascii>Oakville</city_ascii>
+    <lat>43.45</lat>
+    <lng>-79.6833</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>213759</population>
+    <density>1538.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124847707</id>
+    <city>Prince Rupert</city>
+    <city_ascii>Prince Rupert</city_ascii>
+    <lat>54.3122</lat>
+    <lng>-130.3271</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>12300</population>
+    <density>186.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124349489</id>
+    <city>Kugluktuk</city>
+    <city_ascii>Kugluktuk</city_ascii>
+    <lat>67.82384812</lat>
+    <lng>-115.099089</lng>
+    <province_abbrev>NU</province_abbrev>
+    <province>Nunavut</province>
+    <capital />
+    <population>956</population>
+    <density>2845.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124361489</id>
+    <city>Nipigon</city>
+    <city_ascii>Nipigon</city_ascii>
+    <lat>49.0153</lat>
+    <lng>-88.2683</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>1642</population>
+    <density>15</density>
+  </canada_city>
+  <canada_city>
+    <id>1124208917</id>
+    <city>Yellowknife</city>
+    <city_ascii>Yellowknife</city_ascii>
+    <lat>62.4709</lat>
+    <lng>-114.4053</lng>
+    <province_abbrev>NT</province_abbrev>
+    <province>Northwest Territories</province>
+    <capital>provincial</capital>
+    <population>20340</population>
+    <density>196.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124441118</id>
+    <city>Shawinigan</city>
+    <city_ascii>Shawinigan</city_ascii>
+    <lat>46.5667</lat>
+    <lng>-72.75</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>49620</population>
+    <density>68</density>
+  </canada_city>
+  <canada_city>
+    <id>1124659892</id>
+    <city>Shelburne</city>
+    <city_ascii>Shelburne</city_ascii>
+    <lat>43.7633</lat>
+    <lng>-65.3236</lng>
+    <province_abbrev>NS</province_abbrev>
+    <province>Nova Scotia</province>
+    <capital />
+    <population>1743</population>
+    <density>197.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124144510</id>
+    <city>Dauphin</city>
+    <city_ascii>Dauphin</city_ascii>
+    <lat>51.1992</lat>
+    <lng>-100.0633</lng>
+    <province_abbrev>MN</province_abbrev>
+    <province>Manitoba</province>
+    <capital />
+    <population>8034</population>
+    <density>670.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124596377</id>
+    <city>Cambridge Bay</city>
+    <city_ascii>Cambridge Bay</city_ascii>
+    <lat>69.1528</lat>
+    <lng>-105.1707</lng>
+    <province_abbrev>NU</province_abbrev>
+    <province>Nunavut</province>
+    <capital />
+    <population>1766</population>
+    <density>8.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124049830</id>
+    <city>Orillia</city>
+    <city_ascii>Orillia</city_ascii>
+    <lat>44.6</lat>
+    <lng>-79.4167</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>33411</population>
+    <density>1171.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124952542</id>
+    <city>Cochrane</city>
+    <city_ascii>Cochrane</city_ascii>
+    <lat>51.189</lat>
+    <lng>-114.467</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>32199</population>
+    <density>1019.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124296729</id>
+    <city>Cochrane</city>
+    <city_ascii>Cochrane</city_ascii>
+    <lat>49.0667</lat>
+    <lng>-81.0167</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>5321</population>
+    <density>9.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124521303</id>
+    <city>Moncton</city>
+    <city_ascii>Moncton</city_ascii>
+    <lat>46.1328</lat>
+    <lng>-64.7714</lng>
+    <province_abbrev>NB</province_abbrev>
+    <province>New Brunswick</province>
+    <capital />
+    <population>119785</population>
+    <density>564.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124398712</id>
+    <city>Thunder Bay</city>
+    <city_ascii>Thunder Bay</city_ascii>
+    <lat>48.3822</lat>
+    <lng>-89.2461</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>108843</population>
+    <density>332.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124655166</id>
+    <city>Brossard</city>
+    <city_ascii>Brossard</city_ascii>
+    <lat>45.4667</lat>
+    <lng>-73.45</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>91525</population>
+    <density>2025.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124000383</id>
+    <city>Cape Breton</city>
+    <city_ascii>Cape Breton</city_ascii>
+    <lat>46.1389</lat>
+    <lng>-60.1931</lng>
+    <province_abbrev>NS</province_abbrev>
+    <province>Nova Scotia</province>
+    <capital />
+    <population>93694</population>
+    <density>38.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124823140</id>
+    <city>Melville</city>
+    <city_ascii>Melville</city_ascii>
+    <lat>50.9306</lat>
+    <lng>-102.8078</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>4562</population>
+    <density>307.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124850754</id>
+    <city>St. Albert</city>
+    <city_ascii>St. Albert</city_ascii>
+    <lat>53.6303</lat>
+    <lng>-113.6258</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>68232</population>
+    <density>1426.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124407487</id>
+    <city>Trois-Rivières</city>
+    <city_ascii>Trois-Rivieres</city_ascii>
+    <lat>46.35</lat>
+    <lng>-72.55</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>139163</population>
+    <density>482.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124110693</id>
+    <city>Thompson</city>
+    <city_ascii>Thompson</city_ascii>
+    <lat>55.7433</lat>
+    <lng>-97.8553</lng>
+    <province_abbrev>MN</province_abbrev>
+    <province>Manitoba</province>
+    <capital />
+    <population>13035</population>
+    <density>784.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124147219</id>
+    <city>Victoria</city>
+    <city_ascii>Victoria</city_ascii>
+    <lat>48.4283</lat>
+    <lng>-123.3647</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital>provincial</capital>
+    <population>363222</population>
+    <density>4722.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124000196</id>
+    <city>Victoria</city>
+    <city_ascii>Victoria</city_ascii>
+    <lat>49.6644</lat>
+    <lng>-98.9153</lng>
+    <province_abbrev>MN</province_abbrev>
+    <province>Manitoba</province>
+    <capital />
+    <population>1132</population>
+    <density>2.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124686252</id>
+    <city>Matagami</city>
+    <city_ascii>Matagami</city_ascii>
+    <lat>49.75</lat>
+    <lng>-77.6333</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>1526</population>
+    <density>22.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124469960</id>
+    <city>London</city>
+    <city_ascii>London</city_ascii>
+    <lat>42.9836</lat>
+    <lng>-81.2497</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>423369</population>
+    <density>1002.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124618383</id>
+    <city>Weyburn</city>
+    <city_ascii>Weyburn</city_ascii>
+    <lat>49.6611</lat>
+    <lng>-103.8525</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>11019</population>
+    <density>579.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124000500</id>
+    <city>Coquitlam</city>
+    <city_ascii>Coquitlam</city_ascii>
+    <lat>49.2839</lat>
+    <lng>-122.7919</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>148625</population>
+    <density>1216.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124267752</id>
+    <city>Rouyn-Noranda</city>
+    <city_ascii>Rouyn-Noranda</city_ascii>
+    <lat>48.2333</lat>
+    <lng>-79.0167</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>42313</population>
+    <density>7.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124804545</id>
+    <city>Sioux Lookout</city>
+    <city_ascii>Sioux Lookout</city_ascii>
+    <lat>50.1</lat>
+    <lng>-91.9167</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>5272</population>
+    <density>13.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124717040</id>
+    <city>Beaver River</city>
+    <city_ascii>Beaver River</city_ascii>
+    <lat>54.3531</lat>
+    <lng>-109.5575</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>1216</population>
+    <density>0.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124789635</id>
+    <city>North Battleford</city>
+    <city_ascii>North Battleford</city_ascii>
+    <lat>52.7575</lat>
+    <lng>-108.2861</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>13836</population>
+    <density>412.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124005958</id>
+    <city>Squamish</city>
+    <city_ascii>Squamish</city_ascii>
+    <lat>49.7017</lat>
+    <lng>-123.1589</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>23819</population>
+    <density>227.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124623893</id>
+    <city>Nanaimo</city>
+    <city_ascii>Nanaimo</city_ascii>
+    <lat>49.1642</lat>
+    <lng>-123.9364</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>106079</population>
+    <density>1104.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124737006</id>
+    <city>Brantford</city>
+    <city_ascii>Brantford</city_ascii>
+    <lat>43.1667</lat>
+    <lng>-80.25</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>104688</population>
+    <density>1061.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124499880</id>
+    <city>Selkirk</city>
+    <city_ascii>Selkirk</city_ascii>
+    <lat>50.1436</lat>
+    <lng>-96.8839</lng>
+    <province_abbrev>MN</province_abbrev>
+    <province>Manitoba</province>
+    <capital />
+    <population>10278</population>
+    <density>413.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124058496</id>
+    <city>North Bay</city>
+    <city_ascii>North Bay</city_ascii>
+    <lat>46.3</lat>
+    <lng>-79.45</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>52662</population>
+    <density>166.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124081402</id>
+    <city>Dawson Creek</city>
+    <city_ascii>Dawson Creek</city_ascii>
+    <lat>55.7606</lat>
+    <lng>-120.2356</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>12323</population>
+    <density>461.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124113576</id>
+    <city>Cambridge</city>
+    <city_ascii>Cambridge</city_ascii>
+    <lat>43.3972</lat>
+    <lng>-80.3114</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>138479</population>
+    <density>1225.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124398936</id>
+    <city>Repulse Bay</city>
+    <city_ascii>Repulse Bay</city_ascii>
+    <lat>66.5628</lat>
+    <lng>-86.3186</lng>
+    <province_abbrev>NU</province_abbrev>
+    <province>Nunavut</province>
+    <capital />
+    <population>1082</population>
+    <density>2.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124839247</id>
+    <city>Antigonish</city>
+    <city_ascii>Antigonish</city_ascii>
+    <lat>45.6167</lat>
+    <lng>-61.9833</lng>
+    <province_abbrev>NS</province_abbrev>
+    <province>Nova Scotia</province>
+    <capital />
+    <population>5620</population>
+    <density>871.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124539524</id>
+    <city>Sudbury</city>
+    <city_ascii>Sudbury</city_ascii>
+    <lat>46.49</lat>
+    <lng>-81.01</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>166004</population>
+    <density>52.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124303972</id>
+    <city>Medicine Hat</city>
+    <city_ascii>Medicine Hat</city_ascii>
+    <lat>50.0417</lat>
+    <lng>-110.6775</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>63382</population>
+    <density>565.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124369757</id>
+    <city>Inukjuak</city>
+    <city_ascii>Inukjuak</city_ascii>
+    <lat>58.4824</lat>
+    <lng>-78.1309</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>1757</population>
+    <density>31.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124252668</id>
+    <city>Port Moody</city>
+    <city_ascii>Port Moody</city_ascii>
+    <lat>49.2831</lat>
+    <lng>-122.8317</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>33535</population>
+    <density>1297.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124158530</id>
+    <city>Kitchener</city>
+    <city_ascii>Kitchener</city_ascii>
+    <lat>43.4186</lat>
+    <lng>-80.4728</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>522888</population>
+    <density>1877.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124051728</id>
+    <city>Lloydminster</city>
+    <city_ascii>Lloydminster</city_ascii>
+    <lat>53.2783</lat>
+    <lng>-110.005</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>31582</population>
+    <density>655.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124000858</id>
+    <city>Lloydminster</city>
+    <city_ascii>Lloydminster</city_ascii>
+    <lat>53.2807</lat>
+    <lng>-110.035</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>19739</population>
+    <density>823.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124983867</id>
+    <city>Yarmouth</city>
+    <city_ascii>Yarmouth</city_ascii>
+    <lat>43.8361</lat>
+    <lng>-66.1175</lng>
+    <province_abbrev>NS</province_abbrev>
+    <province>Nova Scotia</province>
+    <capital />
+    <population>7848</population>
+    <density>616.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124816720</id>
+    <city>Bathurst</city>
+    <city_ascii>Bathurst</city_ascii>
+    <lat>47.62</lat>
+    <lng>-65.65</lng>
+    <province_abbrev>NB</province_abbrev>
+    <province>New Brunswick</province>
+    <capital />
+    <population>15985</population>
+    <density>132.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124897904</id>
+    <city>Biggar</city>
+    <city_ascii>Biggar</city_ascii>
+    <lat>52.059</lat>
+    <lng>-107.979</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>2161</population>
+    <density>137.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124343190</id>
+    <city>Kindersley</city>
+    <city_ascii>Kindersley</city_ascii>
+    <lat>51.4678</lat>
+    <lng>-109.1567</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>4597</population>
+    <density>347.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124116419</id>
+    <city>Inuvik</city>
+    <city_ascii>Inuvik</city_ascii>
+    <lat>68.3407</lat>
+    <lng>-133.6096</lng>
+    <province_abbrev>NT</province_abbrev>
+    <province>Northwest Territories</province>
+    <capital />
+    <population>3243</population>
+    <density>51.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124937794</id>
+    <city>Cranbrook</city>
+    <city_ascii>Cranbrook</city_ascii>
+    <lat>49.5097</lat>
+    <lng>-115.7667</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>20499</population>
+    <density>641.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124760634</id>
+    <city>Timmins</city>
+    <city_ascii>Timmins</city_ascii>
+    <lat>48.4667</lat>
+    <lng>-81.3333</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>41145</population>
+    <density>13.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124000620</id>
+    <city>Naramata</city>
+    <city_ascii>Naramata</city_ascii>
+    <lat>49.5886</lat>
+    <lng>-119.5838</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>1628</population>
+    <density>200.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124433645</id>
+    <city>Rimouski</city>
+    <city_ascii>Rimouski</city_ascii>
+    <lat>48.45</lat>
+    <lng>-68.53</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>48935</population>
+    <density>144.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124140302</id>
+    <city>Tofino</city>
+    <city_ascii>Tofino</city_ascii>
+    <lat>49.1275</lat>
+    <lng>-125.8852</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>2217</population>
+    <density>183.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124000296</id>
+    <city>Boucherville</city>
+    <city_ascii>Boucherville</city_ascii>
+    <lat>45.6</lat>
+    <lng>-73.45</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>41743</population>
+    <density>587.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124121940</id>
+    <city>Richmond</city>
+    <city_ascii>Richmond</city_ascii>
+    <lat>49.1667</lat>
+    <lng>-123.1333</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>209937</population>
+    <density>1629</density>
+  </canada_city>
+  <canada_city>
+    <id>1124993496</id>
+    <city>Channel-Port aux Basques</city>
+    <city_ascii>Channel-Port aux Basques</city_ascii>
+    <lat>47.5694</lat>
+    <lng>-59.1361</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+    <capital />
+    <population>4067</population>
+    <density>104.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124825478</id>
+    <city>Vancouver</city>
+    <city_ascii>Vancouver</city_ascii>
+    <lat>49.25</lat>
+    <lng>-123.1</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>2426160</population>
+    <density>5749.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124324905</id>
+    <city>Courtenay</city>
+    <city_ascii>Courtenay</city_ascii>
+    <lat>49.6878</lat>
+    <lng>-124.9944</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>48917</population>
+    <density>876.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124733292</id>
+    <city>Prince George</city>
+    <city_ascii>Prince George</city_ascii>
+    <lat>53.9169</lat>
+    <lng>-122.7494</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>76708</population>
+    <density>242.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124001526</id>
+    <city>Sutton</city>
+    <city_ascii>Sutton</city_ascii>
+    <lat>45.1037249</lat>
+    <lng>-72.61809366</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>1787</population>
+    <density>197.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124244792</id>
+    <city>Corner Brook</city>
+    <city_ascii>Corner Brook</city_ascii>
+    <lat>48.9287</lat>
+    <lng>-57.926</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+    <capital />
+    <population>19333</population>
+    <density>130.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124196524</id>
+    <city>New Westminster</city>
+    <city_ascii>New Westminster</city_ascii>
+    <lat>49.2069</lat>
+    <lng>-122.9111</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>78916</population>
+    <density>5052.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124754728</id>
+    <city>Minto</city>
+    <city_ascii>Minto</city_ascii>
+    <lat>46.1497</lat>
+    <lng>-66.1067</lng>
+    <province_abbrev>NB</province_abbrev>
+    <province>New Brunswick</province>
+    <capital />
+    <population>2305</population>
+    <density>72.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124612546</id>
+    <city>Saskatoon</city>
+    <city_ascii>Saskatoon</city_ascii>
+    <lat>52.1333</lat>
+    <lng>-106.6833</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>266141</population>
+    <density>1174.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124826935</id>
+    <city>Baker Lake</city>
+    <city_ascii>Baker Lake</city_ascii>
+    <lat>64.3287</lat>
+    <lng>-96.0308</lng>
+    <province_abbrev>NU</province_abbrev>
+    <province>Nunavut</province>
+    <capital />
+    <population>2069</population>
+    <density>11.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124268324</id>
+    <city>Saint-Jérôme</city>
+    <city_ascii>Saint-Jerome</city_ascii>
+    <lat>45.7833</lat>
+    <lng>-74</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>100859</population>
+    <density>889.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124404130</id>
+    <city>Red Deer</city>
+    <city_ascii>Red Deer</city_ascii>
+    <lat>52.2681</lat>
+    <lng>-113.8111</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>100844</population>
+    <density>966.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124755168</id>
+    <city>The Pas</city>
+    <city_ascii>The Pas</city_ascii>
+    <lat>53.825</lat>
+    <lng>-101.2533</lng>
+    <province_abbrev>MN</province_abbrev>
+    <province>Manitoba</province>
+    <capital />
+    <population>7302</population>
+    <density>115.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124152692</id>
+    <city>Steinbach</city>
+    <city_ascii>Steinbach</city_ascii>
+    <lat>49.5258</lat>
+    <lng>-96.6839</lng>
+    <province_abbrev>MN</province_abbrev>
+    <province>Manitoba</province>
+    <capital />
+    <population>17806</population>
+    <density>474.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124239138</id>
+    <city>Val-d’Or</city>
+    <city_ascii>Val-d'Or</city_ascii>
+    <lat>48.1</lat>
+    <lng>-77.7833</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>32752</population>
+    <density>9.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124348186</id>
+    <city>Whitehorse</city>
+    <city_ascii>Whitehorse</city_ascii>
+    <lat>60.7029</lat>
+    <lng>-135.0691</lng>
+    <province_abbrev>YT</province_abbrev>
+    <province>Yukon</province>
+    <capital>provincial</capital>
+    <population>28201</population>
+    <density>68.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124531262</id>
+    <city>Chilliwack</city>
+    <city_ascii>Chilliwack</city_ascii>
+    <lat>49.1577</lat>
+    <lng>-121.9509</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>93203</population>
+    <density>356.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124788973</id>
+    <city>Pond Inlet</city>
+    <city_ascii>Pond Inlet</city_ascii>
+    <lat>72.6808</lat>
+    <lng>-77.7503</lng>
+    <province_abbrev>NU</province_abbrev>
+    <province>Nunavut</province>
+    <capital />
+    <population>1617</population>
+    <density>9.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124795742</id>
+    <city>Centreville</city>
+    <city_ascii>Centreville</city_ascii>
+    <lat>45.13</lat>
+    <lng>-64.5224</lng>
+    <province_abbrev>NS</province_abbrev>
+    <province>Nova Scotia</province>
+    <capital />
+    <population>1159</population>
+    <density>490.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124028015</id>
+    <city>Quesnel</city>
+    <city_ascii>Quesnel</city_ascii>
+    <lat>52.9784</lat>
+    <lng>-122.4927</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>12110</population>
+    <density>279.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124274233</id>
+    <city>Edmundston</city>
+    <city_ascii>Edmundston</city_ascii>
+    <lat>47.3765</lat>
+    <lng>-68.3253</lng>
+    <province_abbrev>NB</province_abbrev>
+    <province>New Brunswick</province>
+    <capital />
+    <population>16437</population>
+    <density>153.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124131074</id>
+    <city>Hinton</city>
+    <city_ascii>Hinton</city_ascii>
+    <lat>53.4114</lat>
+    <lng>-117.5639</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>9882</population>
+    <density>294.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124195431</id>
+    <city>Dieppe</city>
+    <city_ascii>Dieppe</city_ascii>
+    <lat>46.0989</lat>
+    <lng>-64.7242</lng>
+    <province_abbrev>NB</province_abbrev>
+    <province>New Brunswick</province>
+    <capital />
+    <population>28114</population>
+    <density>365</density>
+  </canada_city>
+  <canada_city>
+    <id>1124502071</id>
+    <city>Granby</city>
+    <city_ascii>Granby</city_ascii>
+    <lat>45.4</lat>
+    <lng>-72.7333</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>69025</population>
+    <density>452.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124437897</id>
+    <city>Châteauguay</city>
+    <city_ascii>Chateauguay</city_ascii>
+    <lat>45.38</lat>
+    <lng>-73.75</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>75891</population>
+    <density>1481.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124472413</id>
+    <city>Gimli</city>
+    <city_ascii>Gimli</city_ascii>
+    <lat>50.63309122</lat>
+    <lng>-96.99232943</lng>
+    <province_abbrev>MN</province_abbrev>
+    <province>Manitoba</province>
+    <capital />
+    <population>2345</population>
+    <density>938</density>
+  </canada_city>
+  <canada_city>
+    <id>1124361295</id>
+    <city>Nelson</city>
+    <city_ascii>Nelson</city_ascii>
+    <lat>49.5</lat>
+    <lng>-117.2833</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>11198</population>
+    <density>930.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124355399</id>
+    <city>Mont-Laurier</city>
+    <city_ascii>Mont-Laurier</city_ascii>
+    <lat>46.55</lat>
+    <lng>-75.5</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>13779</population>
+    <density>23.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124942230</id>
+    <city>Gjoa Haven</city>
+    <city_ascii>Gjoa Haven</city_ascii>
+    <lat>68.6448</lat>
+    <lng>-95.8912</lng>
+    <province_abbrev>NU</province_abbrev>
+    <province>Nunavut</province>
+    <capital />
+    <population>1324</population>
+    <density>46.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124440356</id>
+    <city>Peterborough</city>
+    <city_ascii>Peterborough</city_ascii>
+    <lat>44.3</lat>
+    <lng>-78.3167</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>84793</population>
+    <density>1291.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124000480</id>
+    <city>Langley</city>
+    <city_ascii>Langley</city_ascii>
+    <lat>49.09869081</lat>
+    <lng>-122.6597287</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>28963</population>
+    <density>2845.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124902252</id>
+    <city>La Sarre</city>
+    <city_ascii>La Sarre</city_ascii>
+    <lat>48.8</lat>
+    <lng>-79.2</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>7719</population>
+    <density>51.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124735582</id>
+    <city>Kamloops</city>
+    <city_ascii>Kamloops</city_ascii>
+    <lat>50.6761</lat>
+    <lng>-120.3408</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>97902</population>
+    <density>328.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124560722</id>
+    <city>Gillam</city>
+    <city_ascii>Gillam</city_ascii>
+    <lat>56.34891796</lat>
+    <lng>-94.71112885</lng>
+    <province_abbrev>MN</province_abbrev>
+    <province>Manitoba</province>
+    <capital />
+    <population>836</population>
+    <density>824.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124546267</id>
+    <city>Fortune</city>
+    <city_ascii>Fortune</city_ascii>
+    <lat>47.07221121</lat>
+    <lng>-55.82431659</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+    <capital />
+    <population>894</population>
+    <density>1671.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124379539</id>
+    <city>Iqaluit</city>
+    <city_ascii>Iqaluit</city_ascii>
+    <lat>63.7598</lat>
+    <lng>-68.5107</lng>
+    <province_abbrev>NU</province_abbrev>
+    <province>Nunavut</province>
+    <capital>provincial</capital>
+    <population>7740</population>
+    <density>147.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124823933</id>
+    <city>Quebec City</city>
+    <city_ascii>Quebec City</city_ascii>
+    <lat>46.8139</lat>
+    <lng>-71.2081</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital>provincial</capital>
+    <population>733156</population>
+    <density>1214.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124952899</id>
+    <city>Truro</city>
+    <city_ascii>Truro</city_ascii>
+    <lat>45.3647</lat>
+    <lng>-63.28</lng>
+    <province_abbrev>NS</province_abbrev>
+    <province>Nova Scotia</province>
+    <capital />
+    <population>23583</population>
+    <density>345.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124000922</id>
+    <city>Clarendon</city>
+    <city_ascii>Clarendon</city_ascii>
+    <lat>45.65</lat>
+    <lng>-76.5167</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>1256</population>
+    <density>3.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124434578</id>
+    <city>Meadow Lake</city>
+    <city_ascii>Meadow Lake</city_ascii>
+    <lat>54.1242</lat>
+    <lng>-108.4358</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>5344</population>
+    <density>433.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124170853</id>
+    <city>Leduc</city>
+    <city_ascii>Leduc</city_ascii>
+    <lat>53.2594</lat>
+    <lng>-113.5492</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>34094</population>
+    <density>806.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124001159</id>
+    <city>Paradise</city>
+    <city_ascii>Paradise</city_ascii>
+    <lat>47.5333</lat>
+    <lng>-52.8667</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+    <capital />
+    <population>22957</population>
+    <density>773.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124087342</id>
+    <city>Thessalon</city>
+    <city_ascii>Thessalon</city_ascii>
+    <lat>46.25</lat>
+    <lng>-83.55</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>1279</population>
+    <density>284.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124938303</id>
+    <city>Cornwall</city>
+    <city_ascii>Cornwall</city_ascii>
+    <lat>45.0275</lat>
+    <lng>-74.74</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>47845</population>
+    <density>777.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124879731</id>
+    <city>Happy Valley</city>
+    <city_ascii>Happy Valley</city_ascii>
+    <lat>53.3396</lat>
+    <lng>-60.4467</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+    <capital />
+    <population>8109</population>
+    <density>26.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124859576</id>
+    <city>Baie-Comeau</city>
+    <city_ascii>Baie-Comeau</city_ascii>
+    <lat>49.2167</lat>
+    <lng>-68.15</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>20687</population>
+    <density>61.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124665510</id>
+    <city>Bayfield</city>
+    <city_ascii>Bayfield</city_ascii>
+    <lat>43.5615</lat>
+    <lng>-81.6983</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>1394</population>
+    <density>448.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124006333</id>
+    <city>Athabasca</city>
+    <city_ascii>Athabasca</city_ascii>
+    <lat>54.7197</lat>
+    <lng>-113.2856</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>2965</population>
+    <density>168</density>
+  </canada_city>
+  <canada_city>
+    <id>1124149787</id>
+    <city>Victoriaville</city>
+    <city_ascii>Victoriaville</city_ascii>
+    <lat>46.05</lat>
+    <lng>-71.9667</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>47760</population>
+    <density>566.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124001733</id>
+    <city>Redwater</city>
+    <city_ascii>Redwater</city_ascii>
+    <lat>53.9489</lat>
+    <lng>-113.1067</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>2115</population>
+    <density>106.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124001853</id>
+    <city>Whitehead</city>
+    <city_ascii>Whitehead</city_ascii>
+    <lat>49.7981</lat>
+    <lng>-100.2575</lng>
+    <province_abbrev>MN</province_abbrev>
+    <province>Manitoba</province>
+    <capital />
+    <population>1679</population>
+    <density>2.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124968815</id>
+    <city>Guelph</city>
+    <city_ascii>Guelph</city_ascii>
+    <lat>43.55</lat>
+    <lng>-80.25</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>144356</population>
+    <density>1644.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124731886</id>
+    <city>Pangnirtung</city>
+    <city_ascii>Pangnirtung</city_ascii>
+    <lat>66.1436</lat>
+    <lng>-65.6829</lng>
+    <province_abbrev>NU</province_abbrev>
+    <province>Nunavut</province>
+    <capital />
+    <population>1481</population>
+    <density>190.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124533812</id>
+    <city>Jasper</city>
+    <city_ascii>Jasper</city_ascii>
+    <lat>52.9013</lat>
+    <lng>-118.1312</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>4590</population>
+    <density>5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124154376</id>
+    <city>Powell River</city>
+    <city_ascii>Powell River</city_ascii>
+    <lat>49.8353</lat>
+    <lng>-124.5247</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>13943</population>
+    <density>482.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124001066</id>
+    <city>Nipissing</city>
+    <city_ascii>Nipissing</city_ascii>
+    <lat>46.05</lat>
+    <lng>-79.55</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>1769</population>
+    <density>4.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124399363</id>
+    <city>Ottawa</city>
+    <city_ascii>Ottawa</city_ascii>
+    <lat>45.4247</lat>
+    <lng>-75.695</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital>national</capital>
+    <population>1068821</population>
+    <density>364.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124122753</id>
+    <city>Longueuil</city>
+    <city_ascii>Longueuil</city_ascii>
+    <lat>45.5333</lat>
+    <lng>-73.5167</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>254483</population>
+    <density>2198.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124406431</id>
+    <city>Sept-Îles</city>
+    <city_ascii>Sept-Iles</city_ascii>
+    <lat>50.2167</lat>
+    <lng>-66.3833</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>24569</population>
+    <density>14.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124541904</id>
+    <city>Oshawa</city>
+    <city_ascii>Oshawa</city_ascii>
+    <lat>43.9</lat>
+    <lng>-78.85</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>335949</population>
+    <density>1203.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124112077</id>
+    <city>Whitby</city>
+    <city_ascii>Whitby</city_ascii>
+    <lat>43.8833</lat>
+    <lng>-78.9417</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>138501</population>
+    <density>944.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124239939</id>
+    <city>Brandon</city>
+    <city_ascii>Brandon</city_ascii>
+    <lat>49.8483</lat>
+    <lng>-99.95</lng>
+    <province_abbrev>MN</province_abbrev>
+    <province>Manitoba</province>
+    <capital />
+    <population>51313</population>
+    <density>649.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124500458</id>
+    <city>Flin Flon</city>
+    <city_ascii>Flin Flon</city_ascii>
+    <lat>54.7667</lat>
+    <lng>-101.8778</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>5185</population>
+    <density>448.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124877244</id>
+    <city>Sackville</city>
+    <city_ascii>Sackville</city_ascii>
+    <lat>45.9</lat>
+    <lng>-64.3667</lng>
+    <province_abbrev>NB</province_abbrev>
+    <province>New Brunswick</province>
+    <capital />
+    <population>5331</population>
+    <density>71.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124806868</id>
+    <city>Moose Jaw</city>
+    <city_ascii>Moose Jaw</city_ascii>
+    <lat>50.3933</lat>
+    <lng>-105.5519</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>33665</population>
+    <density>511.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124321390</id>
+    <city>Waterloo</city>
+    <city_ascii>Waterloo</city_ascii>
+    <lat>43.4667</lat>
+    <lng>-80.5167</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>121436</population>
+    <density>1895.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124000201</id>
+    <city>Stephenville</city>
+    <city_ascii>Stephenville</city_ascii>
+    <lat>48.55</lat>
+    <lng>-58.5667</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+    <capital />
+    <population>7344</population>
+    <density>185.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124351657</id>
+    <city>Camrose</city>
+    <city_ascii>Camrose</city_ascii>
+    <lat>53.0167</lat>
+    <lng>-112.8333</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>18772</population>
+    <density>450.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124690423</id>
+    <city>Calgary</city>
+    <city_ascii>Calgary</city_ascii>
+    <lat>51.05</lat>
+    <lng>-114.0667</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>1306784</population>
+    <density>1592.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124151446</id>
+    <city>Hudson Bay</city>
+    <city_ascii>Hudson Bay</city_ascii>
+    <lat>52.851</lat>
+    <lng>-102.392</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>1504</population>
+    <density>86.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124534321</id>
+    <city>Vegreville</city>
+    <city_ascii>Vegreville</city_ascii>
+    <lat>53.4928</lat>
+    <lng>-112.0522</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>5708</population>
+    <density>405.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124212754</id>
+    <city>Gaspé</city>
+    <city_ascii>Gaspe</city_ascii>
+    <lat>48.8333</lat>
+    <lng>-64.4833</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>15163</population>
+    <density>13.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124939649</id>
+    <city>Amos</city>
+    <city_ascii>Amos</city_ascii>
+    <lat>48.5667</lat>
+    <lng>-78.1167</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>12675</population>
+    <density>29.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124492484</id>
+    <city>Wetaskiwin</city>
+    <city_ascii>Wetaskiwin</city_ascii>
+    <lat>52.9694</lat>
+    <lng>-113.3769</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>12594</population>
+    <density>671.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124841556</id>
+    <city>Deer Lake</city>
+    <city_ascii>Deer Lake</city_ascii>
+    <lat>49.1744</lat>
+    <lng>-57.4269</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+    <capital />
+    <population>5249</population>
+    <density>71.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124001940</id>
+    <city>Boisbriand</city>
+    <city_ascii>Boisbriand</city_ascii>
+    <lat>45.62</lat>
+    <lng>-73.83</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>28308</population>
+    <density>1022.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124631364</id>
+    <city>Saint John</city>
+    <city_ascii>Saint John</city_ascii>
+    <lat>45.2806</lat>
+    <lng>-66.0761</lng>
+    <province_abbrev>NB</province_abbrev>
+    <province>New Brunswick</province>
+    <capital />
+    <population>69895</population>
+    <density>221.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124253277</id>
+    <city>Igloolik</city>
+    <city_ascii>Igloolik</city_ascii>
+    <lat>69.3817</lat>
+    <lng>-81.6811</lng>
+    <province_abbrev>NU</province_abbrev>
+    <province>Nunavut</province>
+    <capital />
+    <population>1682</population>
+    <density>16.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124000146</id>
+    <city>North Vancouver</city>
+    <city_ascii>North Vancouver</city_ascii>
+    <lat>49.32019672</lat>
+    <lng>-123.0699402</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>58120</population>
+    <density>4913</density>
+  </canada_city>
+  <canada_city>
+    <id>1124786959</id>
+    <city>Belleville</city>
+    <city_ascii>Belleville</city_ascii>
+    <lat>44.1667</lat>
+    <lng>-77.3833</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>75052</population>
+    <density>222.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124075766</id>
+    <city>Dawson</city>
+    <city_ascii>Dawson</city_ascii>
+    <lat>64.0464</lat>
+    <lng>-139.3893</lng>
+    <province_abbrev>YT</province_abbrev>
+    <province>Yukon</province>
+    <capital />
+    <population>1375</population>
+    <density>42.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124974800</id>
+    <city>Marathon</city>
+    <city_ascii>Marathon</city_ascii>
+    <lat>48.75</lat>
+    <lng>-86.3667</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>3273</population>
+    <density>19.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124272698</id>
+    <city>Markham</city>
+    <city_ascii>Markham</city_ascii>
+    <lat>43.8767</lat>
+    <lng>-79.2633</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>338503</population>
+    <density>1604.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124764245</id>
+    <city>Kapuskasing</city>
+    <city_ascii>Kapuskasing</city_ascii>
+    <lat>49.4167</lat>
+    <lng>-82.4333</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>8292</population>
+    <density>98.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124010388</id>
+    <city>Stettler</city>
+    <city_ascii>Stettler</city_ascii>
+    <lat>52.3236</lat>
+    <lng>-112.7192</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>5952</population>
+    <density>453</density>
+  </canada_city>
+  <canada_city>
+    <id>1124070007</id>
+    <city>Caledon</city>
+    <city_ascii>Caledon</city_ascii>
+    <lat>43.8667</lat>
+    <lng>-79.8667</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>76581</population>
+    <density>111.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124662875</id>
+    <city>Cap-Chat</city>
+    <city_ascii>Cap-Chat</city_ascii>
+    <lat>49.1</lat>
+    <lng>-66.6833</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>2623</population>
+    <density>14.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124769097</id>
+    <city>Fort Saskatchewan</city>
+    <city_ascii>Fort Saskatchewan</city_ascii>
+    <lat>53.7128</lat>
+    <lng>-113.2133</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>27088</population>
+    <density>479.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124491408</id>
+    <city>Fort Smith</city>
+    <city_ascii>Fort Smith</city_ascii>
+    <lat>60.026</lat>
+    <lng>-112.0821</lng>
+    <province_abbrev>NT</province_abbrev>
+    <province>Northwest Territories</province>
+    <capital />
+    <population>2542</population>
+    <density>27.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124509835</id>
+    <city>Sarnia</city>
+    <city_ascii>Sarnia</city_ascii>
+    <lat>42.9994</lat>
+    <lng>-82.3089</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>73944</population>
+    <density>439.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124001824</id>
+    <city>West Vancouver</city>
+    <city_ascii>West Vancouver</city_ascii>
+    <lat>49.3667</lat>
+    <lng>-123.1667</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>44122</population>
+    <density>506.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124878479</id>
+    <city>Terrace</city>
+    <city_ascii>Terrace</city_ascii>
+    <lat>54.5164</lat>
+    <lng>-128.5997</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>14633</population>
+    <density>209.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124760188</id>
+    <city>New Glasgow</city>
+    <city_ascii>New Glasgow</city_ascii>
+    <lat>45.5926</lat>
+    <lng>-62.6455</lng>
+    <province_abbrev>NS</province_abbrev>
+    <province>Nova Scotia</province>
+    <capital />
+    <population>19316</population>
+    <density>951.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124592907</id>
+    <city>Moosonee</city>
+    <city_ascii>Moosonee</city_ascii>
+    <lat>51.2722</lat>
+    <lng>-80.6431</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>1481</population>
+    <density>2.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124566061</id>
+    <city>Orangeville</city>
+    <city_ascii>Orangeville</city_ascii>
+    <lat>43.9167</lat>
+    <lng>-80.1167</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>34177</population>
+    <density>1989.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124567288</id>
+    <city>Hamilton</city>
+    <city_ascii>Hamilton</city_ascii>
+    <lat>43.2567</lat>
+    <lng>-79.8692</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>729560</population>
+    <density>509.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124895094</id>
+    <city>Amherst</city>
+    <city_ascii>Amherst</city_ascii>
+    <lat>45.8167</lat>
+    <lng>-64.2167</lng>
+    <province_abbrev>NS</province_abbrev>
+    <province>Nova Scotia</province>
+    <capital />
+    <population>9548</population>
+    <density>779.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124662123</id>
+    <city>Rivière-du-Loup</city>
+    <city_ascii>Riviere-du-Loup</city_ascii>
+    <lat>47.8333</lat>
+    <lng>-69.5333</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>20118</population>
+    <density>240.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124517495</id>
+    <city>Fort St. John</city>
+    <city_ascii>Fort St. John</city_ascii>
+    <lat>56.2465</lat>
+    <lng>-120.8476</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>21465</population>
+    <density>656.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124258797</id>
+    <city>Leamington</city>
+    <city_ascii>Leamington</city_ascii>
+    <lat>42.0667</lat>
+    <lng>-82.5833</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>35730</population>
+    <density>113.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124711539</id>
+    <city>Southampton</city>
+    <city_ascii>Southampton</city_ascii>
+    <lat>46.0789</lat>
+    <lng>-67.3124</lng>
+    <province_abbrev>NB</province_abbrev>
+    <province>New Brunswick</province>
+    <capital />
+    <population>1484</population>
+    <density>3.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124669512</id>
+    <city>Fort Simpson</city>
+    <city_ascii>Fort Simpson</city_ascii>
+    <lat>61.8082</lat>
+    <lng>-121.3199</lng>
+    <province_abbrev>NT</province_abbrev>
+    <province>Northwest Territories</province>
+    <capital />
+    <population>1202</population>
+    <density>15.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124099415</id>
+    <city>Taloyoak</city>
+    <city_ascii>Taloyoak</city_ascii>
+    <lat>69.5554</lat>
+    <lng>-93.4972</lng>
+    <province_abbrev>NU</province_abbrev>
+    <province>Nunavut</province>
+    <capital />
+    <population>1029</population>
+    <density>27.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124877940</id>
+    <city>Pembroke</city>
+    <city_ascii>Pembroke</city_ascii>
+    <lat>45.8167</lat>
+    <lng>-77.1</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>16571</population>
+    <density>1002.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124001746</id>
+    <city>Fogo Island</city>
+    <city_ascii>Fogo Island</city_ascii>
+    <lat>49.6667</lat>
+    <lng>-54.1833</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+    <capital />
+    <population>2244</population>
+    <density>9.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124321200</id>
+    <city>Lethbridge</city>
+    <city_ascii>Lethbridge</city_ascii>
+    <lat>49.6942</lat>
+    <lng>-112.8328</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>98406</population>
+    <density>812.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124108820</id>
+    <city>Yorkton</city>
+    <city_ascii>Yorkton</city_ascii>
+    <lat>51.2139</lat>
+    <lng>-102.4628</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>16280</population>
+    <density>449.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124586170</id>
+    <city>Montréal</city>
+    <city_ascii>Montreal</city_ascii>
+    <lat>45.5089</lat>
+    <lng>-73.5617</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>3675219</population>
+    <density>4833.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124922301</id>
+    <city>Laval</city>
+    <city_ascii>Laval</city_ascii>
+    <lat>45.5833</lat>
+    <lng>-73.75</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>438366</population>
+    <density>1781</density>
+  </canada_city>
+  <canada_city>
+    <id>1124224963</id>
+    <city>Winnipeg</city>
+    <city_ascii>Winnipeg</city_ascii>
+    <lat>49.8844</lat>
+    <lng>-97.1464</lng>
+    <province_abbrev>MN</province_abbrev>
+    <province>Manitoba</province>
+    <capital>provincial</capital>
+    <population>758515</population>
+    <density>1623.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124286131</id>
+    <city>Brockville</city>
+    <city_ascii>Brockville</city_ascii>
+    <lat>44.5833</lat>
+    <lng>-75.6833</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>22293</population>
+    <density>1057.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124327632</id>
+    <city>Claremont</city>
+    <city_ascii>Claremont</city_ascii>
+    <lat>43.9741</lat>
+    <lng>-79.1316</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>1215</population>
+    <density>573.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124553338</id>
+    <city>Vernon</city>
+    <city_ascii>Vernon</city_ascii>
+    <lat>50.267</lat>
+    <lng>-119.272</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>51896</population>
+    <density>461.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124204302</id>
+    <city>Creston</city>
+    <city_ascii>Creston</city_ascii>
+    <lat>49.09</lat>
+    <lng>-116.51</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>5459</population>
+    <density>626.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124468740</id>
+    <city>Perth</city>
+    <city_ascii>Perth</city_ascii>
+    <lat>46.7393</lat>
+    <lng>-67.6984</lng>
+    <province_abbrev>NB</province_abbrev>
+    <province>New Brunswick</province>
+    <capital />
+    <population>1590</population>
+    <density>177.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124460875</id>
+    <city>Swift Current</city>
+    <city_ascii>Swift Current</city_ascii>
+    <lat>50.2881</lat>
+    <lng>-107.7939</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>16750</population>
+    <density>571.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124282877</id>
+    <city>Glovertown</city>
+    <city_ascii>Glovertown</city_ascii>
+    <lat>48.6667</lat>
+    <lng>-54.05</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+    <capital />
+    <population>2083</population>
+    <density>29.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124505481</id>
+    <city>Grande Prairie</city>
+    <city_ascii>Grande Prairie</city_ascii>
+    <lat>55.1708</lat>
+    <lng>-118.7947</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>64141</population>
+    <density>483.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124841554</id>
+    <city>Joliette</city>
+    <city_ascii>Joliette</city_ascii>
+    <lat>46.0167</lat>
+    <lng>-73.45</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>49246</population>
+    <density>931.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124897699</id>
+    <city>Charlottetown</city>
+    <city_ascii>Charlottetown</city_ascii>
+    <lat>46.2403</lat>
+    <lng>-63.1347</lng>
+    <province_abbrev>PE</province_abbrev>
+    <province>Prince Edward Island</province>
+    <capital>provincial</capital>
+    <population>52390</population>
+    <density>876.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124140229</id>
+    <city>St. Catharines</city>
+    <city_ascii>St. Catharines</city_ascii>
+    <lat>43.1833</lat>
+    <lng>-79.2333</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>242460</population>
+    <density>1422.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124952808</id>
+    <city>Port Alberni</city>
+    <city_ascii>Port Alberni</city_ascii>
+    <lat>49.2339</lat>
+    <lng>-124.805</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>21711</population>
+    <density>928.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124705411</id>
+    <city>Kuujjuaq</city>
+    <city_ascii>Kuujjuaq</city_ascii>
+    <lat>58.1429</lat>
+    <lng>-68.3742</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>2754</population>
+    <density>9.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124817304</id>
+    <city>Burnaby</city>
+    <city_ascii>Burnaby</city_ascii>
+    <lat>49.2667</lat>
+    <lng>-122.9667</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>249125</population>
+    <density>2750.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124502601</id>
+    <city>Mission</city>
+    <city_ascii>Mission</city_ascii>
+    <lat>49.1337</lat>
+    <lng>-122.3112</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>41519</population>
+    <density>182.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124632130</id>
+    <city>Lillooet</city>
+    <city_ascii>Lillooet</city_ascii>
+    <lat>50.6864</lat>
+    <lng>-121.9364</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>2321</population>
+    <density>84.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124955083</id>
+    <city>Burlington</city>
+    <city_ascii>Burlington</city_ascii>
+    <lat>43.3167</lat>
+    <lng>-79.8</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>186948</population>
+    <density>1004.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124808029</id>
+    <city>Abbotsford</city>
+    <city_ascii>Abbotsford</city_ascii>
+    <lat>49.05</lat>
+    <lng>-122.3167</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>153524</population>
+    <density>409</density>
+  </canada_city>
+  <canada_city>
+    <id>1124342541</id>
+    <city>Regina</city>
+    <city_ascii>Regina</city_ascii>
+    <lat>50.4547</lat>
+    <lng>-104.6067</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital>provincial</capital>
+    <population>226404</population>
+    <density>1266.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124518288</id>
+    <city>Chapleau</city>
+    <city_ascii>Chapleau</city_ascii>
+    <lat>47.8333</lat>
+    <lng>-83.4</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>1964</population>
+    <density>138.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124722129</id>
+    <city>Gatineau</city>
+    <city_ascii>Gatineau</city_ascii>
+    <lat>45.4833</lat>
+    <lng>-75.65</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>291041</population>
+    <density>851.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124245809</id>
+    <city>Parry Sound</city>
+    <city_ascii>Parry Sound</city_ascii>
+    <lat>45.3333</lat>
+    <lng>-80.0333</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>6788</population>
+    <density>478.2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124844807</id>
+    <city>Kenora</city>
+    <city_ascii>Kenora</city_ascii>
+    <lat>49.7667</lat>
+    <lng>-94.4833</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>14967</population>
+    <density>70.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124379778</id>
+    <city>Repentigny</city>
+    <city_ascii>Repentigny</city_ascii>
+    <lat>45.7333</lat>
+    <lng>-73.4667</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>86100</population>
+    <density>1399.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124064864</id>
+    <city>Mont-Carmel</city>
+    <city_ascii>Mont-Carmel</city_ascii>
+    <lat>47.4397</lat>
+    <lng>-69.8586</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>1136</population>
+    <density>2.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124763455</id>
+    <city>La Ronge</city>
+    <city_ascii>La Ronge</city_ascii>
+    <lat>55.1</lat>
+    <lng>-105.3</lng>
+    <province_abbrev>SK</province_abbrev>
+    <province>Saskatchewan</province>
+    <capital />
+    <population>5317</population>
+    <density>163.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124941936</id>
+    <city>Peace River</city>
+    <city_ascii>Peace River</city_ascii>
+    <lat>56.2339</lat>
+    <lng>-117.2897</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>6842</population>
+    <density>260.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124001454</id>
+    <city>Surrey</city>
+    <city_ascii>Surrey</city_ascii>
+    <lat>49.19</lat>
+    <lng>-122.8489</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>568322</population>
+    <density>1797.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124112672</id>
+    <city>Mississauga</city>
+    <city_ascii>Mississauga</city_ascii>
+    <lat>43.6</lat>
+    <lng>-79.65</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>717961</population>
+    <density>2452.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124364273</id>
+    <city>Richmond Hill</city>
+    <city_ascii>Richmond Hill</city_ascii>
+    <lat>43.8667</lat>
+    <lng>-79.4333</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>202022</population>
+    <density>2004.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124704011</id>
+    <city>Niagara Falls</city>
+    <city_ascii>Niagara Falls</city_ascii>
+    <lat>43.06</lat>
+    <lng>-79.1067</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>94415</population>
+    <density>449.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124295097</id>
+    <city>Dryden</city>
+    <city_ascii>Dryden</city_ascii>
+    <lat>49.7833</lat>
+    <lng>-92.8333</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>7749</population>
+    <density>117.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124797865</id>
+    <city>Digby</city>
+    <city_ascii>Digby</city_ascii>
+    <lat>44.6222</lat>
+    <lng>-65.7606</lng>
+    <province_abbrev>NS</province_abbrev>
+    <province>Nova Scotia</province>
+    <capital />
+    <population>2060</population>
+    <density>654.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124868159</id>
+    <city>Atikokan</city>
+    <city_ascii>Atikokan</city_ascii>
+    <lat>48.75</lat>
+    <lng>-91.6167</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>2753</population>
+    <density>8.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124309634</id>
+    <city>Arviat</city>
+    <city_ascii>Arviat</city_ascii>
+    <lat>61.0996</lat>
+    <lng>-94.1688</lng>
+    <province_abbrev>NU</province_abbrev>
+    <province>Nunavut</province>
+    <capital />
+    <population>2766</population>
+    <density>20.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124351648</id>
+    <city>Banff</city>
+    <city_ascii>Banff</city_ascii>
+    <lat>51.1781</lat>
+    <lng>-115.5719</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital />
+    <population>8305</population>
+    <density>1646</density>
+  </canada_city>
+  <canada_city>
+    <id>1124130981</id>
+    <city>Halifax</city>
+    <city_ascii>Halifax</city_ascii>
+    <lat>44.6475</lat>
+    <lng>-63.5906</lng>
+    <province_abbrev>NS</province_abbrev>
+    <province>Nova Scotia</province>
+    <capital>provincial</capital>
+    <population>439819</population>
+    <density>80.3</density>
+  </canada_city>
+  <canada_city>
+    <id>1124310517</id>
+    <city>Gander</city>
+    <city_ascii>Gander</city_ascii>
+    <lat>48.9569</lat>
+    <lng>-54.6089</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+    <capital />
+    <population>11880</population>
+    <density>113.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124721803</id>
+    <city>Hay River</city>
+    <city_ascii>Hay River</city_ascii>
+    <lat>60.7531</lat>
+    <lng>-115.9004</lng>
+    <province_abbrev>NT</province_abbrev>
+    <province>Northwest Territories</province>
+    <capital />
+    <population>3528</population>
+    <density>26.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124000141</id>
+    <city>Vaughan</city>
+    <city_ascii>Vaughan</city_ascii>
+    <lat>43.8333</lat>
+    <lng>-79.5</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>323103</population>
+    <density>1185.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124851971</id>
+    <city>Campbell River</city>
+    <city_ascii>Campbell River</city_ascii>
+    <lat>50.0244</lat>
+    <lng>-125.2475</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>38108</population>
+    <density>246</density>
+  </canada_city>
+  <canada_city>
+    <id>1124646146</id>
+    <city>Cape Dorset</city>
+    <city_ascii>Cape Dorset</city_ascii>
+    <lat>64.2237</lat>
+    <lng>-76.5405</lng>
+    <province_abbrev>NU</province_abbrev>
+    <province>Nunavut</province>
+    <capital />
+    <population>1441</population>
+    <density>147.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124808047</id>
+    <city>St. Anthony</city>
+    <city_ascii>St. Anthony</city_ascii>
+    <lat>51.3725</lat>
+    <lng>-55.5947</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+    <capital />
+    <population>2258</population>
+    <density>61</density>
+  </canada_city>
+  <canada_city>
+    <id>1124821980</id>
+    <city>Williams Lake</city>
+    <city_ascii>Williams Lake</city_ascii>
+    <lat>52.1294</lat>
+    <lng>-122.1383</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>11906</population>
+    <density>330.5</density>
+  </canada_city>
+  <canada_city>
+    <id>1124473757</id>
+    <city>Port Coquitlam</city>
+    <city_ascii>Port Coquitlam</city_ascii>
+    <lat>49.2625</lat>
+    <lng>-122.7811</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>61498</population>
+    <density>2108.7</density>
+  </canada_city>
+  <canada_city>
+    <id>1124918690</id>
+    <city>Kensington</city>
+    <city_ascii>Kensington</city_ascii>
+    <lat>46.4333</lat>
+    <lng>-63.65</lng>
+    <province_abbrev>PE</province_abbrev>
+    <province>Prince Edward Island</province>
+    <capital />
+    <population>1743</population>
+    <density>537.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124762629</id>
+    <city>Hensall</city>
+    <city_ascii>Hensall</city_ascii>
+    <lat>43.4345</lat>
+    <lng>-81.504</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>1126</population>
+    <density>569</density>
+  </canada_city>
+  <canada_city>
+    <id>1124010116</id>
+    <city>Saint-Hyacinthe</city>
+    <city_ascii>Saint-Hyacinthe</city_ascii>
+    <lat>45.6167</lat>
+    <lng>-72.95</lng>
+    <province_abbrev>QC</province_abbrev>
+    <province>Quebec</province>
+    <capital />
+    <population>57239</population>
+    <density>303.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124625989</id>
+    <city>Brampton</city>
+    <city_ascii>Brampton</city_ascii>
+    <lat>43.6833</lat>
+    <lng>-79.7667</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>656480</population>
+    <density>2469</density>
+  </canada_city>
+  <canada_city>
+    <id>1124191574</id>
+    <city>Smithers</city>
+    <city_ascii>Smithers</city_ascii>
+    <lat>54.7819</lat>
+    <lng>-127.1681</lng>
+    <province_abbrev>BC</province_abbrev>
+    <province>British Columbia</province>
+    <capital />
+    <population>5351</population>
+    <density>514.9</density>
+  </canada_city>
+  <canada_city>
+    <id>1124367015</id>
+    <city>Newcastle</city>
+    <city_ascii>Newcastle</city_ascii>
+    <lat>47.1725</lat>
+    <lng>-65.5551</lng>
+    <province_abbrev>NB</province_abbrev>
+    <province>New Brunswick</province>
+    <capital />
+    <population>1149</population>
+    <density>2</density>
+  </canada_city>
+  <canada_city>
+    <id>1124290735</id>
+    <city>Edmonton</city>
+    <city_ascii>Edmonton</city_ascii>
+    <lat>53.5344</lat>
+    <lng>-113.4903</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+    <capital>provincial</capital>
+    <population>1151635</population>
+    <density>1320.4</density>
+  </canada_city>
+  <canada_city>
+    <id>1124623613</id>
+    <city>Owen Sound</city>
+    <city_ascii>Owen Sound</city_ascii>
+    <lat>44.5667</lat>
+    <lng>-80.9333</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>22318</population>
+    <density>892.6</density>
+  </canada_city>
+  <canada_city>
+    <id>1124279679</id>
+    <city>Toronto</city>
+    <city_ascii>Toronto</city_ascii>
+    <lat>43.7417</lat>
+    <lng>-79.3733</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital>provincial</capital>
+    <population>5647656</population>
+    <density>4427.8</density>
+  </canada_city>
+  <canada_city>
+    <id>1124248298</id>
+    <city>Cobalt</city>
+    <city_ascii>Cobalt</city_ascii>
+    <lat>47.4</lat>
+    <lng>-79.6833</lng>
+    <province_abbrev>ON</province_abbrev>
+    <province>Ontario</province>
+    <capital />
+    <population>1118</population>
+    <density>776</density>
+  </canada_city>
+  <canada_city>
+    <id>1124990202</id>
+    <city>Airdrie</city>
+    <city_ascii>Airdrie</city_ascii>
+    <lat>51.2917</lat>
+    <lng>-114.0144</lng>
+    <province_abbrev>AB</province_abbrev>
+    <province>Alberta</province>
+	<capital />
+    <population>74100</population>
+    <density>878.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124257527</id>
+    <city>Grand Bank</city>
+    <city_ascii>Grand Bank</city_ascii>
+    <lat>47.1</lat>
+    <lng>-55.7833</lng>
+    <province_abbrev>NL</province_abbrev>
+    <province>Newfoundland and Labrador</province>
+	<capital />
+    <population>2310</population>
+    <density>136.1</density>
+  </canada_city>
+  <canada_city>
+    <id>1124061289</id>
+    <city>Fredericton</city>
+    <city_ascii>Fredericton</city_ascii>
+    <lat>45.9636</lat>
+    <lng>-66.6431</lng>
+    <province_abbrev>NB</province_abbrev>
+    <province>New Brunswick</province>
+    <capital>provincial</capital>
+    <population>64614</population>
+    <density>471.3</density>
+  </canada_city>
+</canadian_cities>

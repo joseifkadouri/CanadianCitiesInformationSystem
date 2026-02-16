@@ -1,0 +1,251 @@
+id,city,city_ascii,lat,lng,province_abbrev,province,capital,population,density
+1124001699,Maple Ridge,Maple Ridge,49.2167,-122.6,BC,British Columbia,,90990,339.7
+1124719084,Nain,Nain,56.5422,-61.6928,NL,Newfoundland and Labrador,,1125,11.9
+1124856215,Red Lake,Red Lake,51.0333,-93.8333,ON,Ontario,,4107,6.7
+1124080626,Kelowna,Kelowna,49.8881,-119.4956,BC,British Columbia,,181380,682.4
+1124559506,Sherbrooke,Sherbrooke,45.4,-71.9,QC,Quebec,,172950,489.4
+1124376843,Hearst,Hearst,49.6869,-83.6544,ON,Ontario,,5070,51.5
+1124057160,Rankin Inlet,Rankin Inlet,62.83,-92.1321,NU,Nunavut,,2842,140.4
+1124093123,Brooks,Brooks,50.5642,-111.8989,AB,Alberta,,14924,819.8
+1124512812,Burns Lake,Burns Lake,54.2292,-125.7625,BC,British Columbia,,2117,269.8
+1124158154,Prince Albert,Prince Albert,53.2,-105.75,SK,Saskatchewan,,37756,562.1
+1124339378,Port McNeill,Port McNeill,50.5903,-127.0847,BC,British Columbia,,2234,149.9
+1124741456,St. John's,St. John's,47.4817,-52.7971,NL,Newfoundland and Labrador,provincial,185565,247.8
+1124182375,Mirabel,Mirabel,45.65,-74.0833,QC,Quebec,,61108,126.2
+1124340223,Barrie,Barrie,44.3711,-79.6769,ON,Ontario,,154676,1493.1
+1124937351,Port Hardy,Port Hardy,50.7225,-127.4928,BC,British Columbia,,4132,106.7
+1124613898,Penticton,Penticton,49.4911,-119.5886,BC,British Columbia,,36893,857.3
+1124381797,Wawa,Wawa,47.9931,-84.7736,ON,Ontario,,2905,7
+1124962070,Salluit,Salluit,62.2013,-75.6337,QC,Quebec,,1483,101.1
+1124400266,Newmarket,Newmarket,44.05,-79.4667,ON,Ontario,,87942,2284.1
+1124001426,Milton,Milton,43.5083,-79.8833,ON,Ontario,,132979,365.5
+1124624283,Drummondville,Drummondville,45.8833,-72.4833,QC,Quebec,,79258,320.7
+1124261024,Windsor,Windsor,42.2833,-83,ON,Ontario,,306519,1572.8
+1124393373,Chatham,Chatham,42.4229,-82.1324,ON,Ontario,,103988,42.4
+1124080468,Oakville,Oakville,43.45,-79.6833,ON,Ontario,,213759,1538.5
+1124847707,Prince Rupert,Prince Rupert,54.3122,-130.3271,BC,British Columbia,,12300,186.4
+1124349489,Kugluktuk,Kugluktuk,67.82384812,-115.099089,NU,Nunavut,,956,2845.2
+1124361489,Nipigon,Nipigon,49.0153,-88.2683,ON,Ontario,,1642,15
+1124208917,Yellowknife,Yellowknife,62.4709,-114.4053,NT,Northwest Territoriesa,provincial,20340,196.8
+1124441118,Shawinigan,Shawinigan,46.5667,-72.75,QC,Quebec,,49620,68
+1124659892,Shelburne,Shelburne,43.7633,-65.3236,NS,Nova Scotia,,1743,197.2
+1124144510,Dauphin,Dauphin,51.1992,-100.0633,MN,Manitoba,,8034,670.7
+1124596377,Cambridge Bay,Cambridge Bay,69.1528,-105.1707,NU,Nunavut,,1766,8.7
+1124049830,Orillia,Orillia,44.6,-79.4167,ON,Ontario,,33411,1171.1
+1124952542,Cochrane,Cochrane,51.189,-114.467,AB,Alberta,,32199,1019.5
+1124521303,Moncton,Moncton,46.1328,-64.7714,NB,New Brunswick,,119785,564.9
+1124398712,Thunder Bay,Thunder Bay,48.3822,-89.2461,ON,Ontario,,108843,332.1
+1124655166,Brossard,Brossard,45.4667,-73.45,QC,Quebec,,91525,2025.3
+1124000383,Cape Breton,Cape Breton,46.1389,-60.1931,NS,Nova Scotia,,93694,38.7
+1124823140,Melville,Melville,50.9306,-102.8078,SK,Saskatchewan,,4562,307.8
+1124850754,St. Albert,St. Albert,53.6303,-113.6258,AB,Alberta,,68232,1426.4
+1124407487,Trois-Rivières,Trois-Rivieres,46.35,-72.55,QC,Quebec,,139163,482.1
+1124110693,Thompson,Thompson,55.7433,-97.8553,MN,Manitoba,,13035,784.3
+1124147219,Victoria,Victoria,48.4283,-123.3647,BC,British Columbia,provincial,363222,4722.3
+1124686252,Matagami,Matagami,49.75,-77.6333,QC,Quebec,,1526,22.8
+1124469960,London,London,42.9836,-81.2497,ON,Ontario,,423369,1004.3
+1124618383,Weyburn,Weyburn,49.6611,-103.8525,SK,Saskatchewan,,11019,579.1
+1124000500,Coquitlam,Coquitlam,49.2839,-122.7919,BC,British Columbia,,148625,1216.7
+1124267752,Rouyn-Noranda,Rouyn-Noranda,48.2333,-79.0167,QC,Quebec,,42313,7.1
+1124804545,Sioux Lookout,Sioux Lookout,50.1,-91.9167,ON,Ontario,,5272,13.9
+1124717040,Beaver River,Beaver River,54.3531,-109.5575,SK,Saskatchewan,,1216,0.5
+1124789635,North Battleford,North Battleford,52.7575,-108.2861,SK,Saskatchewan,,13836,412.4
+1124005958,Squamish,Squamish,49.7017,-123.1589,BC,British Columbia,,23819,227.5
+1124623893,Nanaimo,Nanaimo,49.1642,-123.9364,BC,British Columbia,,106079,1104.1
+1124737006,Brantford,Brantford,43.1667,-80.25,ON,Ontario,,104688,1061.2
+1124499880,Selkirk,Selkirk,50.1436,-96.8839,MN,Manitoba,,10278,413.4
+1124058496,North Bay,North Bay,46.3,-79.45,ON,Ontario,,52662,166.9
+1124081402,Dawson Creek,Dawson Creek,55.7606,-120.2356,BC,British Columbia,,12323,461.1
+1124113576,Cambridge,Cambridge,43.3972,-80.3114,ON,Ontario,,138479,1225.5
+1124398936,Repulse Bay,Repulse Bay,66.5628,-86.3186,NU,Nunavut,,1082,2.6
+1124839247,Antigonish,Antigonish,45.6167,-61.9833,NS,Nova Scotia,,5620,871.7
+1124539524,Sudbury,Sudbury,46.49,-81.01,ON,Ontario,,166004,52.1
+1124303972,Medicine Hat,Medicine Hat,50.0417,-110.6775,AB,Alberta,,63382,565.1
+1124369757,Inukjuak,Inukjuak,58.4824,-78.1309,QC,Quebec,,1757,31.6
+1124252668,Port Moody,Port Moody,49.2831,-122.8317,BC,British Columbia,,33535,1297.3
+1124158530,Kitchener,Kitchener,43.4186,-80.4728,ON,Ontario,,522888,1877.6
+1124051728,Lloydminster,Lloydminster,53.2783,-110.005,SK,Saskatchewan,,31582,655.8
+1124983867,Yarmouth,Yarmouth,43.8361,-66.1175,NS,Nova Scotia,,7848,616.9
+1124816720,Bathurst,Bathurst,47.62,-65.65,NB,New Brunswick,,15985,132.7
+1124897904,Biggar,Biggar,52.059,-107.979,SK,Saskatchewan,,2161,137.2
+1124343190,Kindersley,Kindersley,51.4678,-109.1567,SK,Saskatchewan,,4597,347.5
+1124116419,Inuvik,Inuvik,68.3407,-133.6096,NT,Northwest Territoriesa,,3243,51.9
+1124937794,Cranbrook,Cranbrook,49.5097,-115.7667,BC,British Columbia,,20499,641.2
+1124760634,Timmins,Timmins,48.4667,-81.3333,ON,Ontario,,41145,13.9
+1124000620,Naramata,Naramata,49.5886,-119.5838,BC,British Columbia,,1628,200.7
+1124433645,Rimouski,Rimouski,48.45,-68.53,QC,Quebec,,48935,144.3
+1124140302,Tofino,Tofino,49.1275,-125.8852,BC,British Columbia,,2217,183.1
+1124000296,Boucherville,Boucherville,45.6,-73.45,QC,Quebec,,41743,587.8
+1124121940,Richmond,Richmond,49.1667,-123.1333,BC,British Columbia,,209937,1629
+1124993496,Channel-Port aux Basques,Channel-Port aux Basques,47.5694,-59.1361,NL,Newfoundland and Labrador,,4067,104.9
+1124825478,Vancouver,Vancouver,49.25,-123.1,BC,British Columbia,,2426160,5749.9
+1124324905,Courtenay,Courtenay,49.6878,-124.9944,BC,British Columbia,,48917,876.7
+1124733292,Prince George,Prince George,53.9169,-122.7494,BC,British Columbia,,76708,242.2
+1124001526,Sutton,Sutton,45.1037249,-72.61809366,QC,Quebec,,1787,197.7
+1124244792,Corner Brook,Corner Brook,48.9287,-57.926,NL,Newfoundland and Labrador,,19333,130.7
+1124196524,New Westminster,New Westminster,49.2069,-122.9111,BC,British Columbia,,78916,5052.4
+1124754728,Minto,Minto,46.1497,-66.1067,NB,New Brunswick,,2305,72.8
+1124612546,Saskatoon,Saskatoon,52.1333,-106.6833,SK,Saskatchewan,,266141,1174.7
+1124826935,Baker Lake,Baker Lake,64.3287,-96.0308,NU,Nunavut,,2069,11.4
+1124268324,Saint-Jérôme,Saint-Jerome,45.7833,-74,QC,Quebec,,100859,889.5
+1124404130,Red Deer,Red Deer,52.2681,-113.8111,AB,Alberta,,100844,966.5
+1124755168,The Pas,The Pas,53.825,-101.2533,MN,Manitoba,,7302,115.3
+1124152692,Steinbach,Steinbach,49.5258,-96.6839,MN,Manitoba,,17806,474.1
+1124239138,Val-d’Or,Val-d'Or,48.1,-77.7833,QC,Quebec,,32752,9.3
+1124348186,Whitehorse,Whitehorse,60.7029,-135.0691,YT,Yukon,provincial,28201,68.1
+1124531262,Chilliwack,Chilliwack,49.1577,-121.9509,BC,British Columbia,,93203,356.6
+1124788973,Pond Inlet,Pond Inlet,72.6808,-77.7503,NU,Nunavut,,1617,9.3
+1124795742,Centreville,Centreville,45.13,-64.5224,NS,Nova Scotia,,1159,490.2
+1124028015,Quesnel,Quesnel,52.9784,-122.4927,BC,British Columbia,,12110,279.8
+1124274233,Edmundston,Edmundston,47.3765,-68.3253,NB,New Brunswick,,16437,153.8
+1124131074,Hinton,Hinton,53.4114,-117.5639,AB,Alberta,,9882,294.8
+1124195431,Dieppe,Dieppe,46.0989,-64.7242,NB,New Brunswick,,28114,365
+1124502071,Granby,Granby,45.4,-72.7333,QC,Quebec,,69025,452.1
+1124437897,Châteauguay,Chateauguay,45.38,-73.75,QC,Quebec,,75891,1481.2
+1124472413,Gimli,Gimli,50.63309122,-96.99232943,MN,Manitoba,,2345,938
+1124361295,Nelson,Nelson,49.5,-117.2833,BC,British Columbia,,11198,930.6
+1124355399,Mont-Laurier,Mont-Laurier,46.55,-75.5,QC,Quebec,,13779,23.3
+1124942230,Gjoa Haven,Gjoa Haven,68.6448,-95.8912,NU,Nunavut,,1324,46.5
+1124440356,Peterborough,Peterborough,44.3,-78.3167,ON,Ontario,,84793,1291.8
+1124000480,Langley,Langley,49.09869081,-122.6597287,BC,British Columbia,,28963,2845.2
+1124902252,La Sarre,La Sarre,48.8,-79.2,QC,Quebec,,7719,51.9
+1124735582,Kamloops,Kamloops,50.6761,-120.3408,BC,British Columbia,,97902,328.6
+1124560722,Gillam,Gillam,56.34891796,-94.71112885,MN,Manitoba,,836,824.5
+1124546267,Fortune,Fortune,47.07221121,-55.82431659,NL,Newfoundland and Labrador,,894,1671.3
+1124379539,Iqaluit,Iqaluit,63.7598,-68.5107,NU,Nunavut,provincial,7740,147.4
+1124823933,Quebec City,Quebec City,46.8139,-71.2081,QC,Quebec,provincial,733156,1214.8
+1124952899,Truro,Truro,45.3647,-63.28,NS,Nova Scotia,,23583,345.3
+1124000922,Clarendon,Clarendon,45.65,-76.5167,QC,Quebec,,1256,3.8
+1124434578,Meadow Lake,Meadow Lake,54.1242,-108.4358,SK,Saskatchewan,,5344,433.6
+1124170853,Leduc,Leduc,53.2594,-113.5492,AB,Alberta,,34094,806.9
+1124001159,Paradise,Paradise,47.5333,-52.8667,NL,Newfoundland and Labrador,,22957,773.8
+1124087342,Thessalon,Thessalon,46.25,-83.55,ON,Ontario,,1279,284.6
+1124938303,Cornwall,Cornwall,45.0275,-74.74,ON,Ontario,,47845,777.9
+1124879731,Happy Valley,Happy Valley,53.3396,-60.4467,NL,Newfoundland and Labrador,,8109,26.5
+1124859576,Baie-Comeau,Baie-Comeau,49.2167,-68.15,QC,Quebec,,20687,61.8
+1124665510,Bayfield,Bayfield,43.5615,-81.6983,ON,Ontario,,1394,448.7
+1124006333,Athabasca,Athabasca,54.7197,-113.2856,AB,Alberta,,2965,168
+1124149787,Victoriaville,Victoriaville,46.05,-71.9667,QC,Quebec,,47760,566.4
+1124001733,Redwater,Redwater,53.9489,-113.1067,AB,Alberta,,2115,106.1
+1124001853,Whitehead,Whitehead,49.7981,-100.2575,MN,Manitoba,,1679,2.9
+1124968815,Guelph,Guelph,43.55,-80.25,ON,Ontario,,144356,1644.1
+1124731886,Pangnirtung,Pangnirtung,66.1436,-65.6829,NU,Nunavut,,1481,190.6
+1124533812,Jasper,Jasper,52.9013,-118.1312,AB,Alberta,,4590,5
+1124154376,Powell River,Powell River,49.8353,-124.5247,BC,British Columbia,,13943,482.4
+1124001066,Nipissing,Nipissing,46.05,-79.55,ON,Ontario,,1769,4.6
+1124399363,Ottawa,Ottawa,45.4247,-75.695,ON,Ontario,national,1068821,364.9
+1124122753,Longueuil,Longueuil,45.5333,-73.5167,QC,Quebec,,254483,2198.2
+1124406431,Sept-Îles,Sept-Iles,50.2167,-66.3833,QC,Quebec,,24569,14.1
+1124541904,Oshawa,Oshawa,43.9,-78.85,ON,Ontario,,335949,1203.6
+1124112077,Whitby,Whitby,43.8833,-78.9417,ON,Ontario,,138501,944.1
+1124239939,Brandon,Brandon,49.8483,-99.95,MN,Manitoba,,51313,649.2
+1124500458,Flin Flon,Flin Flon,54.7667,-101.8778,SK,Saskatchewan,,5185,448.9
+1124877244,Sackville,Sackville,45.9,-64.3667,NB,New Brunswick,,5331,71.9
+1124806868,Moose Jaw,Moose Jaw,50.3933,-105.5519,SK,Saskatchewan,,33665,511.5
+1124321390,Waterloo,Waterloo,43.4667,-80.5167,ON,Ontario,,121436,1895.8
+1124000201,Stephenville,Stephenville,48.55,-58.5667,NL,Newfoundland and Labrador,,7344,185.6
+1124351657,Camrose,Camrose,53.0167,-112.8333,AB,Alberta,,18772,450.5
+1124690423,Calgary,Calgary,51.05,-114.0667,AB,Alberta,,1306784,1592.4
+1124151446,Hudson Bay,Hudson Bay,52.851,-102.392,SK,Saskatchewan,,1504,86.7
+1124534321,Vegreville,Vegreville,53.4928,-112.0522,AB,Alberta,,5708,405.4
+1124212754,Gaspé,Gaspe,48.8333,-64.4833,QC,Quebec,,15163,13.5
+1124939649,Amos,Amos,48.5667,-78.1167,QC,Quebec,,12675,29.5
+1124492484,Wetaskiwin,Wetaskiwin,52.9694,-113.3769,AB,Alberta,,12594,671.6
+1124841556,Deer Lake,Deer Lake,49.1744,-57.4269,NL,Newfoundland and Labrador,,5249,71.7
+1124001940,Boisbriand,Boisbriand,45.62,-73.83,QC,Quebec,,28308,1022.9
+1124631364,Saint John,Saint John,45.2806,-66.0761,NB,New Brunswick,,69895,221.5
+1124253277,Igloolik,Igloolik,69.3817,-81.6811,NU,Nunavut,,1682,16.3
+1124000146,North Vancouver,North Vancouver,49.32019672,-123.0699402,BC,British Columbia,,58120,4913
+1124786959,Belleville,Belleville,44.1667,-77.3833,ON,Ontario,,75052,222.8
+1124075766,Dawson,Dawson,64.0464,-139.3893,YT,Yukon,,1375,42.4
+1124974800,Marathon,Marathon,48.75,-86.3667,ON,Ontario,,3273,19.2
+1124272698,Markham,Markham,43.8767,-79.2633,ON,Ontario,,338503,1604.8
+1124764245,Kapuskasing,Kapuskasing,49.4167,-82.4333,ON,Ontario,,8292,98.3
+1124010388,Stettler,Stettler,52.3236,-112.7192,AB,Alberta,,5952,453
+1124070007,Caledon,Caledon,43.8667,-79.8667,ON,Ontario,,76581,111.2
+1124662875,Cap-Chat,Cap-Chat,49.1,-66.6833,QC,Quebec,,2623,14.4
+1124769097,Fort Saskatchewan,Fort Saskatchewan,53.7128,-113.2133,AB,Alberta,,27088,479.4
+1124000858,Lloydminster,Lloydminster,53.2807,-110.035,AB,Alberta,,19739,823.1
+1124491408,Fort Smith,Fort Smith,60.026,-112.0821,NT,Northwest Territoriesa,,2542,27.4
+1124509835,Sarnia,Sarnia,42.9994,-82.3089,ON,Ontario,,73944,439.6
+1124001824,West Vancouver,West Vancouver,49.3667,-123.1667,BC,British Columbia,,44122,506.1
+1124878479,Terrace,Terrace,54.5164,-128.5997,BC,British Columbia,,14633,209.6
+1124760188,New Glasgow,New Glasgow,45.5926,-62.6455,NS,Nova Scotia,,19316,951.3
+1124592907,Moosonee,Moosonee,51.2722,-80.6431,ON,Ontario,,1481,2.7
+1124566061,Orangeville,Orangeville,43.9167,-80.1167,ON,Ontario,,34177,1989.5
+1124567288,Hamilton,Hamilton,43.2567,-79.8692,ON,Ontario,,729560,509.1
+1124895094,Amherst,Amherst,45.8167,-64.2167,NS,Nova Scotia,,9548,779.7
+1124662123,Rivière-du-Loup,Riviere-du-Loup,47.8333,-69.5333,QC,Quebec,,20118,240.2
+1124517495,Fort St. John,Fort St. John,56.2465,-120.8476,BC,British Columbia,,21465,656.9
+1124258797,Leamington,Leamington,42.0667,-82.5833,ON,Ontario,,35730,113.6
+1124711539,Southampton,Southampton,46.0789,-67.3124,NB,New Brunswick,,1484,3.3
+1124669512,Fort Simpson,Fort Simpson,61.8082,-121.3199,NT,Northwest Territoriesa,,1202,15.3
+1124099415,Taloyoak,Taloyoak,69.5554,-93.4972,NU,Nunavut,,1029,27.3
+1124877940,Pembroke,Pembroke,45.8167,-77.1,ON,Ontario,,16571,1002.8
+1124001746,Fogo Island,Fogo Island,49.6667,-54.1833,NL,Newfoundland and Labrador,,2244,9.4
+1124321200,Lethbridge,Lethbridge,49.6942,-112.8328,AB,Alberta,,98406,812.5
+1124108820,Yorkton,Yorkton,51.2139,-102.4628,SK,Saskatchewan,,16280,449.8
+1124586170,Montréal,Montreal,45.5089,-73.5617,QC,Quebec,,3675219,4833.5
+1124922301,Laval,Laval,45.5833,-73.75,QC,Quebec,,438366,1781
+1124224963,Winnipeg,Winnipeg,49.8844,-97.1464,MN,Manitoba,provincial,758515,1623.3
+1124286131,Brockville,Brockville,44.5833,-75.6833,ON,Ontario,,22293,1057.8
+1124327632,Claremont,Claremont,43.9741,-79.1316,ON,Ontario,,1215,573.6
+1124553338,Vernon,Vernon,50.267,-119.272,BC,British Columbia,,51896,461.7
+1124204302,Creston,Creston,49.09,-116.51,BC,British Columbia,,5459,626.8
+1124468740,Perth,Perth,46.7393,-67.6984,NB,New Brunswick,,1590,177.3
+1124460875,Swift Current,Swift Current,50.2881,-107.7939,SK,Saskatchewan,,16750,571.6
+1124282877,Glovertown,Glovertown,48.6667,-54.05,NL,Newfoundland and Labrador,,2083,29.6
+1124505481,Grande Prairie,Grande Prairie,55.1708,-118.7947,AB,Alberta,,64141,483.3
+1124841554,Joliette,Joliette,46.0167,-73.45,QC,Quebec,,49246,931.2
+1124897699,Charlottetown,Charlottetown,46.2403,-63.1347,PE,Prince Edward Island,provincial,52390,876.6
+1124800737,Windsor,Windsor,44.9803,-64.1292,NS,Nova Scotia,,5514,400.6
+1124140229,St. Catharines,St. Catharines,43.1833,-79.2333,ON,Ontario,,242460,1422.1
+1124952808,Port Alberni,Port Alberni,49.2339,-124.805,BC,British Columbia,,21711,928.9
+1124705411,Kuujjuaq,Kuujjuaq,58.1429,-68.3742,QC,Quebec,,2754,9.4
+1124817304,Burnaby,Burnaby,49.2667,-122.9667,BC,British Columbia,,249125,2750.7
+1124502601,Mission,Mission,49.1337,-122.3112,BC,British Columbia,,41519,182.9
+1124632130,Lillooet,Lillooet,50.6864,-121.9364,BC,British Columbia,,2321,84.4
+1124955083,Burlington,Burlington,43.3167,-79.8,ON,Ontario,,186948,1004.4
+1124808029,Abbotsford,Abbotsford,49.05,-122.3167,BC,British Columbia,,153524,409
+1124342541,Regina,Regina,50.4547,-104.6067,SK,Saskatchewan,provincial,226404,1266.2
+1124518288,Chapleau,Chapleau,47.8333,-83.4,ON,Ontario,,1964,138.2
+1124722129,Gatineau,Gatineau,45.4833,-75.65,QC,Quebec,,291041,851.4
+1124245809,Parry Sound,Parry Sound,45.3333,-80.0333,ON,Ontario,,6788,478.2
+1124844807,Kenora,Kenora,49.7667,-94.4833,ON,Ontario,,14967,70.7
+1124379778,Repentigny,Repentigny,45.7333,-73.4667,QC,Quebec,,86100,1399.6
+1124064864,Mont-Carmel,Mont-Carmel,47.4397,-69.8586,QC,Quebec,,1136,2.7
+1124763455,La Ronge,La Ronge,55.1,-105.3,SK,Saskatchewan,,5317,163.9
+1124941936,Peace River,Peace River,56.2339,-117.2897,AB,Alberta,,6842,260.6
+1124001454,Surrey,Surrey,49.19,-122.8489,BC,British Columbia,,568322,1797.9
+1124112672,Mississauga,Mississauga,43.6,-79.65,ON,Ontario,,717961,2452.5
+1124364273,Richmond Hill,Richmond Hill,43.8667,-79.4333,ON,Ontario,,202022,2004.4
+1124704011,Niagara Falls,Niagara Falls,43.06,-79.1067,ON,Ontario,,94415,449.1
+1124295097,Dryden,Dryden,49.7833,-92.8333,ON,Ontario,,7749,117.1
+1124797865,Digby,Digby,44.6222,-65.7606,NS,Nova Scotia,,2060,654.6
+1124868159,Atikokan,Atikokan,48.75,-91.6167,ON,Ontario,,2753,8.6
+1124309634,Arviat,Arviat,61.0996,-94.1688,NU,Nunavut,,2766,20.1
+1124351648,Banff,Banff,51.1781,-115.5719,AB,Alberta,,8305,1646
+1124130981,Halifax,Halifax,44.6475,-63.5906,NS,Nova Scotia,provincial,439819,80.3
+1124310517,Gander,Gander,48.9569,-54.6089,NL,Newfoundland and Labrador,,11880,113.7
+1124721803,Hay River,Hay River,60.7531,-115.9004,NT,Northwest Territoriesa,,3528,26.5
+1124000141,Vaughan,Vaughan,43.8333,-79.5,ON,Ontario,,323103,1185.9
+1124851971,Campbell River,Campbell River,50.0244,-125.2475,BC,British Columbia,,38108,246
+1124646146,Cape Dorset,Cape Dorset,64.2237,-76.5405,NU,Nunavut,,1441,147.9
+1124808047,St. Anthony,St. Anthony,51.3725,-55.5947,NL,Newfoundland and Labrador,,2258,61
+1124821980,Williams Lake,Williams Lake,52.1294,-122.1383,BC,British Columbia,,11906,330.5
+1124473757,Port Coquitlam,Port Coquitlam,49.2625,-122.7811,BC,British Columbia,,61498,2108.7
+1124918690,Kensington,Kensington,46.4333,-63.65,PE,Prince Edward Island,,1743,537.9
+1124762629,Hensall,Hensall,43.4345,-81.504,ON,Ontario,,1126,569
+1124296729,Cochrane,Cochrane,49.0667,-81.0167,ON,Ontario,,5321,9.9
+1124010116,Saint-Hyacinthe,Saint-Hyacinthe,45.6167,-72.95,QC,Quebec,,57239,303.1
+1124625989,Brampton,Brampton,43.6833,-79.7667,ON,Ontario,,656480,2469
+1124000196,Victoria,Victoria,49.6644,-98.9153,MN,Manitoba,,1132,2.2
+1124191574,Smithers,Smithers,54.7819,-127.1681,BC,British Columbia,,5351,514.9
+1124367015,Newcastle,Newcastle,47.1725,-65.5551,NB,New Brunswick,,1149,2
+1124290735,Edmonton,Edmonton,53.5344,-113.4903,AB,Alberta,provincial,1151635,1320.4
+1124623613,Owen Sound,Owen Sound,44.5667,-80.9333,ON,Ontario,,22318,892.6
+1124279679,Toronto,Toronto,43.7417,-79.3733,ON,Ontario,provincial,5647656,4427.8
+1124248298,Cobalt,Cobalt,47.4,-79.6833,ON,Ontario,,1118,776
+1124990202,Airdrie,Airdrie,51.2917,-114.0144,AB,Alberta,,74100,878.1
+1124257527,Grand Bank,Grand Bank,47.1,-55.7833,NL,Newfoundland and Labrador,,2310,136.1
+1124061289,Fredericton,Fredericton,45.9636,-66.6431,NB,New Brunswick,provincial,64614,471.3
